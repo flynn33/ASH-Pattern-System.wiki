@@ -6,10 +6,11 @@ The ASH Pattern System repository is the canonical, platform-neutral specificati
 
 | Area | Status |
 |---|---|
-| Foundational math baseline (R1) | Complete and canonical (full `F2^9`) |
-| State/recovery semantics realignment (R2) | Complete |
-| Contracts and verification rebuild (R3) | Complete |
-| Downstream handoff templates (Phase 4) | Complete |
+| Math baseline | Canonical and aligned to `F2^9` |
+| Core semantics | Active source-of-truth layer |
+| Contracts and verification | Active conformance layer |
+| Governance and GitHub agents | Active enforcement layer |
+| Downstream handoff templates | Active delivery layer |
 | Main repository mode | Maintenance mode (canonical corrections and governance upkeep) |
 
 ## Architecture At A Glance

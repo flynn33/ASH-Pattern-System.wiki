@@ -34,9 +34,9 @@ Reference: `specs/core/codeword-set.pseudo.md`
 4. Same codeword applied twice returns original state.
 5. The codeword set is fixed and non-extensible.
 
-## Superseded Model Boundary
+## Boundary Rule
 
-The legacy 8+1 interpretation is historical only and must not be used as canonical authority for implementation behavior.
+Canonical processing uses the full 9-bit model throughout. No alternate foundational decomposition may replace the `F2^9` baseline.
 
 ## Related Pages
 

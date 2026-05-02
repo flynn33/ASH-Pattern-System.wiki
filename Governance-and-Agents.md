@@ -15,7 +15,7 @@ Primary governance documents:
 | Agent | Workflow | Purpose |
 |---|---|---|
 | Alignment Agent | `.github/workflows/alignment-agent.yml` | Blocks implementation-code drift in canonical repo |
-| Canonical Semantic Integrity Agent | `.github/workflows/canonical-semantic-integrity-agent.yml` | Blocks superseded canonical-language reintroduction and semantic authority inversion |
+| Canonical Semantic Integrity Agent | `.github/workflows/canonical-semantic-integrity-agent.yml` | Blocks non-canonical math-language reintroduction and semantic authority inversion |
 | Math Integrity Agent | `.github/workflows/math-integrity-agent.yml` | Protects locked 9D math-critical paths |
 | Downstream Conformance Agent | `.github/workflows/downstream-conformance-agent.yml` | Reusable downstream artifact/conformance validation |
 | No AI Attribution Agent | `.github/workflows/no-ai-attribution.yml` | Rejects AI-attribution markers in commits/authors/files |
@@ -28,6 +28,6 @@ Primary governance documents:
 - Canonical truth remains in `specs/` plus governance documents.
 - Agent output that conflicts with canonical specs must be corrected in agent logic.
 
-## Report-Only Promotion Pattern
+## Workflow Mode
 
-Sentinel workflows generally launch with `REPORT_ONLY=1` and are promoted to blocking after clean main-branch runs.
+Sentinel workflows respect the `REPORT_ONLY` environment variable in each workflow file. Report-only mode emits findings without blocking; blocking mode enforces them.

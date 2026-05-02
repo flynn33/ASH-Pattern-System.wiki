@@ -20,7 +20,7 @@ Use this sequence to understand the repository from canonical intent to downstre
 | Is this an implementation repo? | No. Implementation code belongs in downstream repos. |
 | What state model is canonical? | Full `F2^9`, 512-state space. |
 | What transformation is canonical? | XOR-by-codeword with `C subset F2^9`. |
-| Is the 8+1 model canonical? | No, it is superseded. |
+| Where does the math come from? | The ASH Model source grounding summarized in the canonical specs. |
 | What proves downstream conformance? | Invariants + category coverage + contract satisfaction + diagnostic completeness. |
 
 ## What To Read In The Repository
